@@ -1,8 +1,11 @@
 /** 站点文案与案例数据 */
 
-export const RESUME_URL = "/projects/张喆涵-27校招.pdf";
+export const RESUME_URL = "/projects/张喆涵个人简历.pdf";
+export const CONTACT_PHONE = "18826079659";
+export const CONTACT_EMAIL = "3062282106@qq.com";
 
 export const NAV = [
+  { href: "#experience", label: "工作经历" },
   { href: "#background", label: "项目背景" },
   { href: "#main-case", label: "营销自动化" },
   { href: "#agent", label: "Agent" },
@@ -13,7 +16,7 @@ export const NAV = [
 ];
 
 export const PLATFORM_METRICS = [
-  { value: "46+", label: "AI 管线" },
+  { value: "56+", label: "AI 管线" },
   { value: "58", label: "覆盖游戏" },
   { value: "37,461", label: "累计调用 · 套" },
   { value: "50–200%", unit: "+", label: "单模块效率提升" },
@@ -29,41 +32,11 @@ export const PLATFORM_VALUE = [
 ];
 
 export const CASE_RESULT = [
-  { value: "150+", unit: "素材", label: "单任务最多 · 12–15 分钟" },
-  { value: "64", unit: "渠道", label: "适配宣发渠道" },
-  { value: "90%", unit: "", label: "模块验收一次通过率" },
-  { value: "70%", unit: "", label: "单张模型调用成本降低约" },
+  { value: "150+", label: "单任务最多生成素材数，12–15 分钟交付" },
+  { value: "90%", label: "模块验收一次通过率" },
+  { value: "约 70%", label: "单张模型调用成本降幅" },
 ];
 
-export const PAINS = [
-  { no: "01", title: "多渠道，重复制作", text: "同一活动要适配多个资源位，尺寸、体积与安全区分别核对。", tag: "业务" },
-  { no: "02", title: "参数难懂，失败难处理", text: "运营要理解专业参数，生成失败后还要跨工具找原因、重新提交。", tag: "体验" },
-  { no: "03", title: "生成后，还要人工收尾", text: "通用 AI 不能直接满足内部素材、品牌规范与成品交付要求。", tag: "交付" },
-];
-
-export const OLD_FLOW = ["业务提单，等待排期", "设计理解需求、查找规范", "逐资源位生成、适配", "审核返工，打包交付"];
-export const NEW_FLOW = ["业务选择场景、提交素材", "自动匹配规格与场景策略", "批量生成，跟踪任务状态", "校验成品，汇总交付"];
-
-export const MARKETING_DECISIONS = [
-  {
-    no: "01", title: "把专业参数收敛为业务输入", label: "降低使用门槛",
-    problem: "参数理解成本高，用户容易在配置环节中断。",
-    decision: "活动、渠道与素材作为输入；参数默认，状态可见。",
-    outcome: "运营自助发起批量任务。",
-  },
-  {
-    no: "02", title: "为生成波动设计兜底路径", label: "交付质量",
-    problem: "单次模型生成存在波动，失败后缺少可继续的路径。",
-    decision: "双版生成，失败自动修正；以验收结果判定完成。",
-    outcome: "一次通过 90% · 兜底可用 95%",
-  },
-  {
-    no: "03", title: "把内容策略与渠道规格资产化", label: "质量与成本",
-    problem: "提示词、投放经验和素材规格分散，难以复用。",
-    decision: "场景策略与渠道规范入库，按需路由并持续回流。",
-    outcome: "614 条场景数据 · 6 类策略 · 调用成本降低约 70%",
-  },
-];
 
 export const PIPELINE = [
   { no: "01", title: "需求解析", hint: "目标与参数", type: "execute", detail: "将自然语言目标拆成结构化任务，明确活动、输入素材与交付范围。", rule: "必填参数缺失或取值非法，拦截后续执行。" },
@@ -154,6 +127,60 @@ export const SIMPLIFY_LANES = [
   { tag: "FlowX", steps: "上传 KV / 导出", highlight: true },
 ];
 
+export const INTERNSHIPS = [
+  {
+    company: "逸仙集团",
+    team: "IT 中心",
+    logo: { src: "/projects/yatsen-group-logo.png", width: 596, height: 335 },
+    role: "AI 产品实习生",
+    start: "2026-01",
+    end: "2026-04",
+    summary: "面向完美日记、科兰黎等品牌，负责飞书和企业微信智能体的产品规划、需求拆解、原型设计和效果验收。为私域运营智能体设计 RAG 知识库，支持品牌知识检索与回答溯源。同时参与品牌小程序和商城后台的权益礼金、礼品券功能设计。",
+    demos: [
+      {
+        id: "zhixu",
+        title: "品牌知识库搭建与RAG工程",
+        lead: "为员工和外部 Agent 提供统一的企业知识检索服务。",
+        paragraphs: [
+          "设计并搭建品牌知识库",
+          "员工通过网页查询，外部 Agent 通过 MCP 按同一权限检索有效资料并回读原文。结合混合检索、Rerank 重排和分阶段结果对照，定位召回遗漏与排序问题。",
+        ],
+        video: "/projects/zhixu-knowledge-demo.mp4",
+        poster: "/projects/zhixu-knowledge-demo-poster.webp",
+      },
+      {
+        id: "private-agent",
+        title: "企微私域客服智能体",
+        paragraphs: [
+          "设计达尔肤企微私域客服智能体，减少客服反复查资料和确认口径的工作。会话与记忆按品牌和用户隔离，后续咨询可沿用该用户已确认的信息，如肤质和偏好等。回复评价入库后经复核，可用于完善知识和评测集。",
+        ],
+        video: "/projects/private-agent-launch.mp4",
+        poster: "/projects/private-agent-launch-poster.webp",
+      },
+    ],
+  },
+  {
+    company: "网易互娱",
+    team: "管线生产与设计组",
+    logo: { src: "/projects/netease-games-logo.png", width: 177, height: 58 },
+    role: "AIGC 产品实习生",
+    start: "2026-04",
+    end: "2026-11",
+    summary: "参与游戏美术 AIGC 平台建设，为游戏运营和设计团队设计素材生产管线。负责多模态 Agent 的设计与搭建，编排执行、创意、视觉和质检四类角色，制定 12 项评测维度及验收标准。相关管线的生产效率提升约 75%。",
+  },
+];
+
+export const ABOUT_SKILLS = [
+  "产品原型与 Spec",
+  "AI 全栈",
+  "AIGC 创作",
+  "Agent 编排与评测",
+  "Figma",
+  "Claude Code",
+  "Blender",
+  "ComfyUI",
+];
+
 export const STRENGTHS = [
   ["01", "业务问题抽象", "结合用户反馈与任务路径，识别高频生产问题，把业务经验、渠道规范和素材要求转为可配置规则。"],
   ["02", "AI 机制设计", "为模型与 Agent 定义路由、执行契约、验收门禁和异常恢复，让生成能力能够承担具体任务。"],
@@ -212,22 +239,15 @@ export const REPEAT_CASES = [
 ];
 
 export const SCENE_ROLES = [
-  {
-    tag: "运营",
-    title: "快速出素材",
-    extra: "活动图、动图、多渠道规格",
-    text: "固定、批量的需求交给模板替换与批量出图，一句话或一套配置搞定，不再逐张等美术排期",
-  },
-  {
-    tag: "美术",
-    title: "高频素材处理与创作",
-    extra: "三视图、扩图、肤色矫正、无限画布",
-    text: "重复的处理交给工具批量做，把精力留给创作；多步产出在无限画布上编排成完整作品",
-  },
-  {
-    tag: "内容",
-    title: "从图到片到配音的成片链路",
-    extra: "分镜、视频生成、音频",
-    text: "分镜到成片一条链路批量完成，内容制作环节全链路打通",
-  },
+  { title: "美术人员", text: "减少重复操作，把时间留给创意、视觉判断与最终质检。" },
+  { title: "业务人员", text: "简单、标准化任务可自助完成，减少提单与等待排期。" },
+];
+
+export const SCENE_USE_CASES = [
+  { title: "视觉生成", text: "端内 banner、周边素材、海报" },
+  { title: "赛事生产", text: "选手定妆照、标题设计、赛事资源位" },
+  { title: "广告适配", text: "回流广告、短视频封面、渠道素材" },
+  { title: "品牌延展", text: "Logo 延展、描边、多规格适配" },
+  { title: "动效包装", text: "循环动效、模板化动画、批量成片" },
+  { title: "交付处理", text: "裁切、压缩、格式、命名、归档" },
 ];

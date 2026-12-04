@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import Placeholder from "../components/Placeholder.jsx";
-import { CANVAS_DEMOS, PROJECTS, RESUME_URL, STRENGTHS, WORKFLOW_DEMOS } from "../content.js";
+import {
+  ABOUT_SKILLS, CANVAS_DEMOS, CONTACT_EMAIL, CONTACT_PHONE,
+  PROJECTS, RESUME_URL, STRENGTHS, WORKFLOW_DEMOS,
+} from "../content.js";
 import SceneFuture from "./SceneFuture.jsx";
 import MarketEvidence from "./MarketEvidence.jsx";
 
@@ -94,11 +97,11 @@ export default function MoreWork() {
         <div className="container">
           <div className="section-kicker sub-kicker reveal"><span>BUSINESS CASES</span><b>相同的产品思路，落到不同生产场景</b></div>
 
-          <article className="split-case dynamic-case reveal" id="dynamic-case">
+          <article className="split-case dynamic-case reveal" id="dynamic-case" aria-labelledby="dynamic-case-title">
+            <h2 className="case-heading" id="dynamic-case-title"><span>CASE 03</span> 动态内容供给平台化</h2>
             <div className="dynamic-case-intro">
               <div className="split-copy">
-                <span className="eyebrow">03 / 动态内容供给平台化</span>
-                <h2>把专业动效制作<br /><span>封装为自助生产能力</span></h2>
+                <h3 className="case-subheading">把专业动效制作 <em>封装为自助生产能力</em></h3>
                 <p>上传 KV，批量生成动效并按渠道规格导出。</p>
                 <div className="mini-compare">
                   <div className="old"><span>人工制作</span><b>约 15 分钟 / 条</b><small>专业人员调整与导出</small></div>
@@ -115,12 +118,13 @@ export default function MoreWork() {
             </div>
           </article>
 
-          <article className="template-case" id="template-case">
-            <div className="template-case-head reveal">
-              <div><span className="eyebrow">04 / 表格驱动的模板批量替换</span><h2>模板驱动生产<br /><span>规模化内容交付</span></h2></div>
-            </div>
+          <article className="template-case" id="template-case" aria-labelledby="template-case-title">
+            <header className="template-case-head reveal">
+              <h2 className="case-heading" id="template-case-title"><span>CASE 04</span> 表格驱动的模板批量替换</h2>
+              <h3 className="case-subheading">模板驱动生产 <em>规模化内容交付</em></h3>
+            </header>
             <div className="template-proof-grid reveal">
-              <figure>
+              <figure className="template-demo">
                 <DemoVideo title="模板替换" video="/projects/flowx/template-swap-demo.mp4" poster="/projects/flowx/template-swap-demo-poster.webp" />
               </figure>
               <figure><img src="/projects/模板替换-配置流程.webp" alt="模板批量替换的 Excel 数据、字体与图层配置界面" loading="lazy" decoding="async" /></figure>
@@ -165,14 +169,20 @@ export default function MoreWork() {
         </div>
       </section>
 
-      <section className="strengths section-pad" id="about">
+      <SceneFuture />
+
+      <section className="strengths section-pad" id="about" aria-labelledby="about-title">
         <div className="container">
-          <div className="section-kicker about-kicker reveal"><span>ABOUT ME</span></div>
+          <h2 className="about-heading reveal" id="about-title">ABOUT ME</h2>
           <div className="strength-grid">
             {STRENGTHS.map(([no, title, desc]) => <div className="strength-card reveal" key={no}><span>{no}</span><h3>{title}</h3><p>{desc}</p></div>)}
           </div>
-          <p className="about-tools reveal"><span>工具与技能</span>Figma / 产品原型与 Spec / Python / Web 前端 / 异步任务与前后端协作</p>
-          <SceneFuture embedded />
+          <section className="about-skills reveal" aria-labelledby="about-skills-title">
+            <h3 id="about-skills-title">SKILLS</h3>
+            <ul role="list">
+              {ABOUT_SKILLS.map((skill) => <li key={skill}>{skill}</li>)}
+            </ul>
+          </section>
         </div>
       </section>
 
@@ -181,6 +191,10 @@ export default function MoreWork() {
         <div className="container footer-inner reveal">
           <p className="eyebrow">LET’S CONNECT</p>
           <h2>让 AI 效率<br /><em>融入生产系统</em></h2>
+          <address className="footer-contact">
+            <div><span>电话</span><a href={`tel:${CONTACT_PHONE}`}>{CONTACT_PHONE}</a></div>
+            <div><span>邮箱</span><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></div>
+          </address>
           <a href={RESUME_URL} download>下载完整简历</a>
         </div>
       </footer>

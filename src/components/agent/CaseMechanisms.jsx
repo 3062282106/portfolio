@@ -60,7 +60,6 @@ export default function CaseMechanisms() {
           ]} />
         </article>
       </div>
-      <div className="agent-hard-rules"><span>客观不过，不进视觉</span><span>重做必须带改动</span><span>没有证据，不放行</span></div>
     </div>
   );
 }

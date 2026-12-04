@@ -38,7 +38,7 @@
 }
 .agent-masthead h2 {
   margin: 0;
-  font-size: clamp(40px, 5.6vw, 84px);
+  font-size: var(--title-section);
   line-height: 1.04;
   letter-spacing: -.04em;
   font-weight: 520;
@@ -242,7 +242,6 @@
   .agent-rail { grid-template-columns: 1fr; padding-top: 8px; gap: 18px; }
   .agent-rail::before { display: none; }
   .agent-rail li { text-align: left; padding: 0; display: grid; grid-template-columns: 40px 1fr; align-items: baseline; }
-  .agent-masthead h2 { font-size: 36px; }
   .agent-past-loop { display: flex; flex-direction: column; width: 100%; }
   .agent-past-steps { display: flex; flex-wrap: wrap; }
   .agent-past-steps li { margin: 0 8px 8px 0; }

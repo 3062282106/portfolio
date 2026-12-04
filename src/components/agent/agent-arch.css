@@ -1,8 +1,4 @@
 .pipeline-board { margin-top: 40px; border: 1px solid rgba(23,226,153,.25); border-radius: 18px; overflow: hidden; background: #080c0a; }
-.pipeline-boundary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 28px; background: rgba(255,255,255,.025); }
-.pipeline-boundary > span { font-size: 11px; color: var(--muted); letter-spacing: .1em; }
-.pipeline-boundary p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
-.pipeline-boundary.end { border-top: 1px solid var(--line); }
 .pipeline-main { padding: 30px 28px; }
 .pipeline-caption { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
 .pipeline-caption b { color: var(--green); font-size: 14px; font-weight: 550; }
@@ -36,7 +32,6 @@
   .pipeline-detail { grid-template-columns: 170px 1fr; }
 }
 @media (max-width: 680px) {
-  .pipeline-boundary { align-items: flex-start; flex-direction: column; gap: 8px; padding: 18px; }
   .pipeline-main { padding: 24px 18px; }
   .pipeline-caption { flex-direction: column; gap: 12px; }
   .pipeline-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

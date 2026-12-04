@@ -6,13 +6,12 @@ import "./agent.css";
 
 export default function AgentSection() {
   return (
-    <section className="agent section-pad case-study" id="agent">
+    <section className="agent section-pad case-study" id="agent" aria-labelledby="agent-case-title">
       <div className="agent-watermark" aria-hidden="true">AGENT</div>
       <div className="container">
-        <header className="agent-masthead case-cover reveal">
-          <span className="agent-kicker">CASE 02 / 多模态资源生产 Agent</span>
-          <h2>多模态资源生产<em>Agent 编排与质量闭环</em></h2>
-        </header>
+        <h2 className="case-heading reveal" id="agent-case-title">
+          <span>CASE 02</span> 多模态资源生产 Agent 编排与质量闭环
+        </h2>
 
         <div className="agent-brief reveal">
           <div><span className="eyebrow">01 / 项目背景</span><p>运营、设计与赛事素材生产，需要跨工具执行与人工验收</p></div>

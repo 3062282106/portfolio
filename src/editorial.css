@@ -32,13 +32,11 @@
 .engine-layers > div + div { border-left: 0; }
 .engine-layers span { margin-bottom: 24px; }
 .engine-layers b { font-size: 17px; font-weight: 500; }
-.delivery-gallery figure, .template-proof-grid figure, .market-board figure { border: 0; border-radius: 0; background: none; }
+.delivery-gallery figure, .template-proof-grid figure { border: 0; border-radius: 0; background: none; }
 .delivery-gallery figcaption { padding: 12px 0 0; border: 0; font-size: 11px; }
 .placeholder.filled { border: 0; border-radius: 0; background: none; }
 
 .pipeline-board { border: 0; border-radius: 0; background: none; overflow: visible; }
-.pipeline-boundary { padding: 16px 0; background: none; border-bottom: 1px solid var(--line); }
-.pipeline-boundary.end { border-top: 0; }
 .pipeline-main { padding: 28px 0; }
 .pipeline-steps { gap: 20px; }
 .pipeline-node { padding: 22px 16px; border: 1px solid var(--line); border-radius: 8px; background: #080c0a; }
@@ -51,7 +49,6 @@
 .pipeline-retry { border-top: 1px solid var(--line); }
 .pipeline-retry .pipeline-node { padding: 18px; }
 .pipeline-detail { margin-top: 24px; padding: 28px; border: 0; border-left: 2px solid var(--green); background: rgba(23,226,153,.035); }
-.agent-hard-rules span::before { content: none; }
 .eval-matrices { border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; }
 .eval-matrices > div { background: none; padding-left: 0; }
 .eval-matrices > div + div { padding-left: 28px; border-left-color: var(--line-soft); }
@@ -67,14 +64,7 @@
 .capability-groups { padding: 0; gap: 32px 24px; }
 .capability-crop { border-radius: 0; }
 .project-card .placeholder { border: 0; border-bottom: 1px solid var(--line); }
-.strength-grid { gap: 0 48px; }
-.strength-card { min-height: 210px; padding: 28px 0; border: 0; border-radius: 0; background: none; }
-.strength-card h3 { margin-top: 28px; }
-.scene-roles { margin-top: 40px; padding: 0; border: 0; border-radius: 0; background: none; }
-.scene-role { padding: 24px 0; border-top: 1px solid var(--line-soft); }
-.scene-role span { padding: 0; border: 0; border-radius: 0; text-align: left; }
-.market-evidence { padding-top: 96px; padding-bottom: 96px; }
-.market-board .ctr-trend { margin: 0; }
+.market-evidence { padding-block: clamp(44px, 5.6vw, 80px); }
 .ctr-trend svg { width: 100%; height: auto; display: block; overflow: visible; }
 .ctr-axis-title, .ctr-period { fill: var(--muted); font-size: 11px; }
 .ctr-grid-line { stroke: var(--line-soft); stroke-width: 1; }
@@ -96,13 +86,10 @@
   .system-inputs, .system-outputs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
   .engine-layers { gap: 8px 20px; }
   .engine-layers b { font-size: 15px; }
-  .pipeline-boundary { padding: 16px 0; }
   .pipeline-main { padding: 24px 0; }
   .pipeline-node { padding: 18px 12px; }
   .pipeline-detail { padding: 24px 20px; min-height: 240px; }
   .eval-matrices > div:nth-child(n) { padding: 24px 0; }
   .quality-metrics > div { padding-right: 12px; }
   .capability-groups { padding: 0; gap: 24px 16px; }
-  .strength-card { min-height: 0; padding: 28px 0; }
-  .market-evidence { padding-top: 72px; padding-bottom: 72px; }
 }

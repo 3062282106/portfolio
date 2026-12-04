@@ -1,4 +1,4 @@
-import { SCENE_ROLES } from "../content.js";
+import { SCENE_ROLES, SCENE_USE_CASES } from "../content.js";
 import "./scene-future.css";
 
 const LOOP_STEPS = [
@@ -11,41 +11,50 @@ const LOOP_STEPS = [
 ];
 
 /**
- * 场景与未来 — 从做功能到做闭环，以及谁在用
+ * 需求与反馈闭环及平台使用场景
  */
-export default function SceneFuture({ embedded = false }) {
-  const Wrapper = embedded ? "div" : "section";
+export default function SceneFuture() {
   return (
-    <Wrapper className={embedded ? "scene about-scene" : "scene section-pad"} id="scene">
-      <div className={embedded ? "about-scene-content" : "container"}>
-        <header className="scene-head reveal">
-          <span className="scene-kicker">SCENE & FUTURE · 谁在用 · 会长成什么</span>
-          <h2>从「做功能」到「做闭环」</h2>
-          <p>需求驱动建设，反馈反哺迭代</p>
-        </header>
-
-        <div className="loop-board reveal">
+    <section className="scene" id="scene" aria-labelledby="scene-title">
+      <div className="container">
+        <h2 className="scene-title reveal" id="scene-title">需求驱动建设，反馈反哺迭代</h2>
+        <div className="scene-overview reveal">
+          <div className="scene-intro">
+            <p>市场产品已经很会「生成」，内部生产真正要求「能交付」。平台定位是把规则与标准封装成网页服务：聚合已验证工作流，降低部署、学习与重复沟通成本。不重复造模型，只把高频、可标准化、可验收的生产环节做成业务服务。</p>
+          </div>
           <ol className="loop-grid" aria-label="需求、建设、使用、反馈、迭代与投入使用，反馈回到真实需求形成闭环">
             {LOOP_STEPS.map((step, index) => (
               <li className={`loop-node loop-${step.type}`} key={step.type}><span>0{index + 1}</span><b>{step.label}</b></li>
             ))}
             <li className="loop-return" aria-hidden="true" />
           </ol>
-          <p className="loop-caption">让平台越用越贴合业务</p>
         </div>
 
-        <div className="scene-roles reveal">
-          {SCENE_ROLES.map((role) => (
-            <article className="scene-role" key={role.tag}>
-              <span>{role.tag}</span>
-              <div>
-                <h3>{role.title} <small>{role.extra}</small></h3>
-                <p>{role.text}</p>
-              </div>
-            </article>
-          ))}
+        <div className="scene-groups reveal">
+          <section aria-labelledby="scene-audiences-title">
+            <h3 id="scene-audiences-title">同一平台，承接两类生产需求</h3>
+            <div className="scene-cards">
+              {SCENE_ROLES.map(({ title, text }) => (
+                <article className="scene-card" key={title}>
+                  <h4>{title}</h4>
+                  <p>{text}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+          <section aria-labelledby="scene-use-cases-title">
+            <h3 id="scene-use-cases-title">把高频业务场景直接做成功能入口</h3>
+            <ol className="scene-cards scene-use-cases" role="list">
+              {SCENE_USE_CASES.map(({ title, text }, index) => (
+                <li className="scene-card" key={title}>
+                  <span aria-hidden="true">0{index + 1}</span>
+                  <div><h4>{title}</h4><p>{text}</p></div>
+                </li>
+              ))}
+            </ol>
+          </section>
         </div>
       </div>
-    </Wrapper>
+    </section>
   );
 }

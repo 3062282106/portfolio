@@ -1,7 +1,8 @@
 import AgentSection from "./components/agent/AgentSection.jsx";
 import Nav from "./components/Nav.jsx";
 import { useReveal } from "./hooks/useReveal.js";
-import HeroSection from "./sections/HeroSection.jsx";
+import HeroSection, { ProjectBackground } from "./sections/HeroSection.jsx";
+import InternshipSection from "./sections/InternshipSection.jsx";
 import MainCase from "./sections/MainCase.jsx";
 import MoreWork from "./sections/MoreWork.jsx";
 import "./portfolio.css";
@@ -18,6 +19,8 @@ export default function App() {
       <Nav />
       <main>
         <HeroSection />
+        <InternshipSection />
+        <ProjectBackground />
         <MainCase />
         <AgentSection />
         <MoreWork />
