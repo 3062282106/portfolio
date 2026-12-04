@@ -93,8 +93,8 @@ export default function MoreWork() {
             <div className="dynamic-proof">
               <Placeholder title="动态素材批量任务与图片集合包界面" src="/projects/图片集合包.webp" />
               <div className="dynamic-examples">
-                <LoopVideo src="/projects/gif1.mp4" alt="平台生成的动态营销素材示例一" />
-                <LoopVideo src="/projects/gif2.mp4" alt="平台生成的动态营销素材示例二" />
+                <img src="/projects/gif1.gif" alt="平台生成的动态营销素材示例一" width="600" height="800" loading="lazy" decoding="async" />
+                <img src="/projects/gif2.gif" alt="平台生成的动态营销素材示例二" width="600" height="800" loading="lazy" decoding="async" />
               </div>
             </div>
           </article>

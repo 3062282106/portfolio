@@ -156,7 +156,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .split-case { gap: 64px; padding: 88px 0; }
 .split-copy .case-learning { margin: 26px 0 0; color: var(--green); font-size: 13px; }
 .dynamic-examples { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; align-items: start; }
-.dynamic-examples img { display: block; width: 100%; border-radius: 12px; }
+.dynamic-examples img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .dynamic-case { grid-template-columns: minmax(0, 1fr); gap: 40px; scroll-margin-top: 88px; }
 .dynamic-case-intro { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: center; }
 .dynamic-case .mini-compare { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
