@@ -1,4 +1,5 @@
 import ChapterHead from "../ChapterHead.jsx";
+import LoopVideo from "../LoopVideo.jsx";
 import Placeholder from "../Placeholder.jsx";
 import Guardrails from "../../sections/Guardrails.jsx";
 import CaseMechanisms from "./CaseMechanisms.jsx";
@@ -28,10 +29,10 @@ export default function AgentSection() {
           <div className="case-proof-heading"><h3>真实任务与交付界面</h3><span>自然语言入口 · 批量生成 · 结果验收</span></div>
           <div className="agent-demo-stack">
             <figure>
-              <img src="/projects/flowx/agent-xiaonai-launch.gif" alt="Agent 小奈上线演示：在平台内描述需求，完成素材生产与交付" width="1200" height="675" loading="lazy" decoding="async" />
+              <LoopVideo src="/projects/flowx/agent-xiaonai-launch.mp4" alt="Agent 小奈上线演示：在平台内描述需求，完成素材生产与交付" width="1200" height="675" />
             </figure>
             <figure>
-              <img src="/projects/flowx/agent-group-delivery.gif" alt="群聊协作演示：带图向小奈提出需求，生成结果链接回传群聊" width="1200" height="675" loading="lazy" decoding="async" />
+              <LoopVideo src="/projects/flowx/agent-group-delivery.mp4" alt="群聊协作演示：带图向小奈提出需求，生成结果链接回传群聊" width="1200" height="675" />
             </figure>
           </div>
           <details className="evidence-details">

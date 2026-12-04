@@ -1,4 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import DemoVideo from "../components/DemoVideo.jsx";
+import LoopVideo from "../components/LoopVideo.jsx";
 import Placeholder from "../components/Placeholder.jsx";
 import {
   ABOUT_SKILLS, CANVAS_DEMOS, CONTACT_EMAIL, CONTACT_PHONE,
@@ -7,7 +9,7 @@ import {
 import SceneFuture from "./SceneFuture.jsx";
 import MarketEvidence from "./MarketEvidence.jsx";
 
-const CAPABILITY_IMAGE = "/projects/flowx/platform-capability-overview.png";
+const CAPABILITY_IMAGE = "/projects/flowx/platform-capability-overview.webp";
 const CAPABILITY_GROUPS = [
   { label: "素材批处理 · AI 管线", crop: [0, 0, 430, 416], alt: "人像切图与 Logo 延展" },
   { label: "动态营销素材 · AI 管线", crop: [466, 0, 427, 416], alt: "动图制作与 GIF 生成" },
@@ -21,7 +23,7 @@ const TEAM_POSTERS = [
   { file: "arneb", name: "Arneb with WoG" },
   { file: "ft", name: "FT" },
   { file: "rival", name: "Rival Esports" },
-].map(({ file, name }) => ({ src: `/projects/flowx/template-team-${file}.png`, alt: `${name} 战队模板替换海报成品` }));
+].map(({ file, name }) => ({ src: `/projects/flowx/template-team-${file}.webp`, alt: `${name} 战队模板替换海报成品` }));
 
 function TeamPosters() {
   const dialogRef = useRef(null);
@@ -50,30 +52,6 @@ function TeamPosters() {
         {poster && <img src={poster.src} alt={poster.alt} width="1920" height="1080" />}
       </dialog>
     </>
-  );
-}
-
-function DemoVideo({ title, video, poster }) {
-  const videoRef = useRef(null);
-
-  useEffect(() => {
-    const element = videoRef.current;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        element.play().catch(() => {});
-      } else {
-        element.pause();
-      }
-    }, { threshold: 0.2 });
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
-
-  return (
-    <video ref={videoRef} className="platform-demo-video" aria-label={`${title}演示`} controls muted loop playsInline preload="none" poster={poster}>
-      <source src={video} type="video/mp4" />
-      <a href={video}>查看{title}演示视频</a>
-    </video>
   );
 }
 
@@ -109,12 +87,15 @@ export default function MoreWork() {
                 </div>
               </div>
               <figure className="dynamic-demo">
-                <img src="/projects/flowx/gif-generation-demo.gif" alt="GIF 自助生产演示：上传图片、配置动效并生成动态素材" width="1600" height="900" loading="lazy" decoding="async" />
+                <LoopVideo src="/projects/flowx/gif-generation-demo.mp4" alt="GIF 自助生产演示：上传图片、配置动效并生成动态素材" width="1600" height="900" />
               </figure>
             </div>
             <div className="dynamic-proof">
-              <Placeholder title="动态素材批量任务与图片集合包界面" src="/projects/图片集合包.png" />
-              <div className="dynamic-examples"><img src="/projects/gif1.gif" alt="平台生成的动态营销素材示例一" loading="lazy" /><img src="/projects/gif2.gif" alt="平台生成的动态营销素材示例二" loading="lazy" /></div>
+              <Placeholder title="动态素材批量任务与图片集合包界面" src="/projects/图片集合包.webp" />
+              <div className="dynamic-examples">
+                <LoopVideo src="/projects/gif1.mp4" alt="平台生成的动态营销素材示例一" />
+                <LoopVideo src="/projects/gif2.mp4" alt="平台生成的动态营销素材示例二" />
+              </div>
             </div>
           </article>
 

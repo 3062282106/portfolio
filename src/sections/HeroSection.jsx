@@ -1,4 +1,5 @@
 import HeroCanvas from "../components/HeroCanvas.jsx";
+import DemoVideo from "../components/DemoVideo.jsx";
 import { PLATFORM_METRICS, PLATFORM_VALUE } from "../content.js";
 
 /**
@@ -50,19 +51,14 @@ export function ProjectBackground() {
           </div>
         </div>
         <div className="bg-shot reveal" id="platform-demo">
-          <video
-            className="platform-demo-video"
-            controls
-            playsInline
-            preload="none"
+          <DemoVideo
+            title="FlowX 平台功能"
+            video="/projects/flowx/platform-demo.mp4"
             poster="/projects/flowx/platform-demo-poster.jpg"
             width="1920"
             height="1080"
-            aria-label="FlowX 平台功能演示"
-          >
-            <source src="/projects/flowx/platform-demo.mp4" type="video/mp4" />
-            <a href="/projects/flowx/platform-demo.mp4">查看 FlowX 平台功能演示视频</a>
-          </video>
+            ariaLabel="FlowX 平台功能演示"
+          />
         </div>
       </div>
       <div className="container platform-overview reveal">

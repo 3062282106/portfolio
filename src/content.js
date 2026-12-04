@@ -97,11 +97,11 @@ export const MAIN_RESULTS = [
 
 export const PROJECTS = [
   { no: "01", title: "AI 分镜助手", desc: "将脚本拆解为分镜，把图像与视频生成衔接为异步任务。", tags: ["脚本拆解", "视频生成", "异步任务"], image: "/projects/分镜.png" },
-  { no: "02", title: "H5 组件生成", desc: "按页面布局与参考风格生成组件，适配不同活动的视觉需求。", tags: ["组件生成", "布局匹配", "风格跟随"], image: "/projects/H5.png" },
+  { no: "02", title: "H5 组件生成", desc: "按页面布局与参考风格生成组件，适配不同活动的视觉需求。", tags: ["组件生成", "布局匹配", "风格跟随"], image: "/projects/H5.webp" },
   { no: "03", title: "字效设计", desc: "从古风、金属、霓虹等风格中选择，为游戏标题和活动主视觉生成字效。", image: "/projects/flowx/ai-game-title-styles.webp" },
-  { no: "04", title: "Logo 创作模块", desc: "内置六类风格模板，支持 Logo 创作及配套品牌延展。", tags: ["配套延展", "多尺寸", "多模型"], image: "/projects/logo.png" },
-  { no: "05", title: "宣发物料自动化管线", desc: "上传 KV 参考图，生成组件库并自动切图、打包交付。", tags: ["KV 参考图", "组件生成", "生产可用"], image: "/projects/H5智能制作.png" },
-  { no: "06", title: "智能定妆照", desc: "封装定妆照、人物三视图与换衣流程，支持批量处理。", tags: ["质感保留", "批量处理", "肤色矫正"], image: "/projects/定妆照.png" },
+  { no: "04", title: "Logo 创作模块", desc: "内置六类风格模板，支持 Logo 创作及配套品牌延展。", tags: ["配套延展", "多尺寸", "多模型"], image: "/projects/logo.webp" },
+  { no: "05", title: "宣发物料自动化管线", desc: "上传 KV 参考图，生成组件库并自动切图、打包交付。", tags: ["KV 参考图", "组件生成", "生产可用"], image: "/projects/H5智能制作.webp" },
+  { no: "06", title: "智能定妆照", desc: "封装定妆照、人物三视图与换衣流程，支持批量处理。", tags: ["质感保留", "批量处理", "肤色矫正"], image: "/projects/定妆照.webp" },
 ];
 
 export const CANVAS_DEMOS = [
@@ -116,9 +116,9 @@ export const WORKFLOW_DEMOS = [
 ];
 
 export const DYNAMIC_GIF_COLS = [
-  ["/projects/gif1.gif"],
-  ["/projects/gif2.gif"],
-  ["/projects/gif3.gif", "/projects/华为_216x216.gif"],
+  ["/projects/gif1.mp4"],
+  ["/projects/gif2.mp4"],
+  ["/projects/gif3.mp4"],
 ];
 
 export const SIMPLIFY_LANES = [
@@ -152,10 +152,19 @@ export const INTERNSHIPS = [
         id: "private-agent",
         title: "企微私域客服智能体",
         paragraphs: [
-          "设计达尔肤企微私域客服智能体，减少客服反复查资料和确认口径的工作。会话与记忆按品牌和用户隔离，后续咨询可沿用该用户已确认的信息，如肤质和偏好等。回复评价入库后经复核，可用于完善知识和评测集。",
+          "设计达尔肤企微私域客服智能体。会话与记忆按品牌和用户隔离，后续咨询可沿用已确认的肤质、偏好等信息。回复评价经复核后回流知识与评测集。",
         ],
         video: "/projects/private-agent-launch.mp4",
         poster: "/projects/private-agent-launch-poster.webp",
+      },
+      {
+        id: "galenic-checkin",
+        title: "科兰黎小红书门店打卡小程序",
+        paragraphs: [
+          "把门店内容沉淀为可复用资产，生成受品牌已确认的事实约束，草稿预生成入库、原子分发，小程序与服务端、Agent 共用同一套接口。",
+        ],
+        video: "/projects/galenic-checkin-demo.mp4",
+        poster: "/projects/galenic-checkin-demo-poster.webp",
       },
     ],
   },
@@ -219,7 +228,7 @@ export const REPEAT_CASES = [
     note: "历年管线实战，约减少",
     stat: "83%",
     after: "人力处理投入",
-    images: ["/projects/定妆照界面.png", "/projects/定妆照展示.png"],
+    images: ["/projects/定妆照界面.png", "/projects/定妆照展示.webp"],
   },
   {
     title: "Logo 智能延展",
@@ -234,7 +243,7 @@ export const REPEAT_CASES = [
     flow: "裁切 / 压缩 / 转格式 / 命名 → 专业效率管线 → 算法智能处理",
     stat: "50%",
     note: "多环节操作封装为自动化流程，提效",
-    images: ["/projects/资源位1.png", "/projects/资源位2.png"],
+    images: ["/projects/资源位1.png", "/projects/资源位2.webp"],
   },
 ];
 

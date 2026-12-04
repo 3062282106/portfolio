@@ -1,3 +1,4 @@
+import LoopVideo from "../components/LoopVideo.jsx";
 import Placeholder from "../components/Placeholder.jsx";
 import { CASE_RESULT } from "../content.js";
 
@@ -27,19 +28,17 @@ export default function MainCase() {
           </div>
 
           <figure className="marketing-demo reveal">
-            <img
-              src="/projects/flowx/marketing-multi-size-ab-skill.gif"
+            <LoopVideo
+              src="/projects/flowx/marketing-multi-size-ab-skill.mp4"
               alt="营销素材批量生成演示，包含参考图上传、多规格配置和 A/B 双版生成"
               width="1040"
               height="585"
-              loading="lazy"
-              decoding="async"
             />
           </figure>
         </div>
 
         <div className="delivery-gallery reveal">
-          <figure className="delivery-wide"><img src="/projects/flowx/marketing-wide.png" alt="梦幻西游回流活动插屏广告成品" width="1110" height="477" loading="lazy" decoding="async" /></figure>
+          <figure className="delivery-wide"><img src="/projects/flowx/marketing-wide.webp" alt="梦幻西游回流活动插屏广告成品" width="1110" height="477" loading="lazy" decoding="async" /></figure>
           <figure className="delivery-portrait"><img src="/projects/flowx/marketing-popup.png" alt="梦幻西游回流活动大神启动弹窗成品" width="580" height="870" loading="lazy" decoding="async" /></figure>
           <figure className="delivery-landscape"><img src="/projects/flowx/marketing-feed.png" alt="同批回流活动内容流横幅成品" width="690" height="188" loading="lazy" decoding="async" /></figure>
         </div>
@@ -47,8 +46,8 @@ export default function MainCase() {
         <details className="evidence-details reveal">
           <summary>查看营销模块界面与生成预览 <span aria-hidden="true">＋</span></summary>
           <div className="case-shots">
-            <Placeholder title="游戏回流营销素材模块的业务配置界面" src="/projects/游戏回流.png" />
-            <Placeholder title="游戏回流营销素材模块的生成结果预览" src="/projects/游戏回流2.png" />
+            <Placeholder title="游戏回流营销素材模块的业务配置界面" src="/projects/游戏回流.webp" />
+            <Placeholder title="游戏回流营销素材模块的生成结果预览" src="/projects/游戏回流2.webp" />
           </div>
         </details>
       </div>

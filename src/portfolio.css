@@ -186,6 +186,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .team-poster-preview { margin: auto; padding: 0; border: 0; overflow: hidden; background: #0b0f0c; }
 .team-poster-preview::backdrop { background: rgb(0 0 0 / 85%); }
 .team-poster-preview img { display: block; width: auto; height: auto; max-width: min(1440px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); }
+main img { cursor: zoom-in; }
+main a img, main button img, main dialog img, main .internship-logo { cursor: default; }
+.image-lightbox img { background: #0d0f0d; }
+.loop-video { display: block; width: 100%; height: auto; background: #0b0f0c; }
+.marketing-demo .loop-video, .dynamic-demo .loop-video { aspect-ratio: 16 / 9; object-fit: cover; }
+.dynamic-examples .loop-video { border-radius: 12px; }
 .team-poster-preview button { position: absolute; inset: 12px 12px auto auto; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgb(255 255 255 / 50%); border-radius: 50%; color: #fff; background: rgb(0 0 0 / 75%); font-size: 25px; cursor: pointer; }
 @media (max-width: 680px) {
   .template-proof-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
@@ -215,7 +221,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 @media (min-width: 1024px) {
   .workflow-demos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-.internships { padding-block: clamp(44px, 5.6vw, 80px); background: var(--bg-2); }
+.internships { padding-block: clamp(44px, 5.6vw, 80px) clamp(22px, 2.8vw, 38px); background: var(--bg-2); }
 .internship {
   --internship-logo-width: clamp(84px, 10vw, 120px);
   display: grid;
@@ -224,7 +230,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   align-items: start;
   gap: clamp(12px, 1.8vw, 22px) 12px;
 }
-.internship + .internship { margin-top: clamp(24px, 3vw, 40px); padding-top: clamp(24px, 3vw, 40px); border-top: 1px solid var(--line); }
+.internship + .internship { margin-top: clamp(80px, 10vw, 132px); }
 .internship header { grid-area: heading; }
 .internship h2 { margin: 0 0 10px; color: var(--green); font-size: var(--title-section); font-weight: 560; line-height: 1.25; }
 .internship-team::before { content: "·"; margin-right: .35em; }
@@ -248,15 +254,35 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   align-items: center;
   gap: 16px clamp(24px, 4vw, 48px);
   padding-top: clamp(16px, 2vw, 24px);
-  border-top: 1px solid var(--line-soft);
 }
 .internship-demo h3 { margin: 0 0 8px; font-size: var(--title-subsection); font-weight: 550; }
 .internship-demo p { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .internship-demo strong { color: var(--text); font-weight: 550; }
+.demo-pair {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px clamp(24px, 4vw, 44px);
+  padding-top: clamp(16px, 2vw, 24px);
+}
+.demo-pair .internship-demo {
+  grid-column: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 0;
+  border-top: 0;
+  align-items: stretch;
+  height: 100%;
+}
+.demo-pair .internship-demo > div { flex: 1 1 auto; }
+.demo-pair .internship-demo > video { margin-top: auto; }
 @media (max-width: 680px) {
   .internship-team { display: block; margin-top: 3px; font-size: var(--title-subsection); }
   .internship-team::before { content: none; }
   .internship-demo { grid-template-columns: minmax(0, 1fr); }
+  .demo-pair { grid-template-columns: minmax(0, 1fr); }
 }
 .about-skills { margin-top: 18px; }
 .about-skills h3 { margin: 0 0 10px; color: var(--green); font-size: var(--title-card); font-weight: 550; }

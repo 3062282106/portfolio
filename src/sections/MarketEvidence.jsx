@@ -1,7 +1,7 @@
 import CtrTrend from "./CtrTrend.jsx";
 
 const SOCIAL_RESULTS = [
-  { platform: "抖音", image: "market-douyin-proof.png", width: 627, height: 507, metrics: [["127万", "最高点赞"], ["78万", "最高转发"], ["3.8万", "最高评论"]] },
+  { platform: "抖音", image: "market-douyin-proof.webp", width: 627, height: 507, metrics: [["127万", "最高点赞"], ["78万", "最高转发"], ["3.8万", "最高评论"]] },
   { platform: "小红书", image: "market-xiaohongshu-proof.png", width: 511, height: 528, metrics: [["7.6万", "最高点赞"], ["2.8万", "最高收藏"], ["6,200", "最高评论"]] },
 ];
 
