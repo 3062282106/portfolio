@@ -188,7 +188,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .team-poster-preview img { display: block; width: auto; height: auto; max-width: min(1440px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); }
 main img { cursor: zoom-in; }
 main a img, main button img, main dialog img, main .internship-logo { cursor: default; }
-.image-lightbox img { background: #0d0f0d; }
+main video.loop-video { cursor: zoom-in; }
+.media-lightbox img, .media-lightbox video { background: #0d0f0d; }
+.media-lightbox video { display: block; width: auto; height: auto; max-width: min(1440px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); }
 .loop-video { display: block; width: 100%; height: auto; background: #0b0f0c; }
 .marketing-demo .loop-video, .dynamic-demo .loop-video { aspect-ratio: 16 / 9; object-fit: cover; }
 .dynamic-examples .loop-video { border-radius: 12px; }

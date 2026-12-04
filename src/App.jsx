@@ -1,5 +1,5 @@
 import AgentSection from "./components/agent/AgentSection.jsx";
-import ImageLightbox from "./components/ImageLightbox.jsx";
+import MediaLightbox from "./components/MediaLightbox.jsx";
 import Nav from "./components/Nav.jsx";
 import { useReveal } from "./hooks/useReveal.js";
 import HeroSection, { ProjectBackground } from "./sections/HeroSection.jsx";
@@ -26,7 +26,7 @@ export default function App() {
         <AgentSection />
         <MoreWork />
       </main>
-      <ImageLightbox />
+      <MediaLightbox />
     </div>
   );
 }

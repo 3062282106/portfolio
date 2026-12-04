@@ -5,7 +5,7 @@ export const CONTACT_PHONE = "18826079659";
 export const CONTACT_EMAIL = "3062282106@qq.com";
 
 export const NAV = [
-  { href: "#experience", label: "工作经历" },
+  { href: "#experience", label: "实习经历" },
   { href: "#background", label: "项目背景" },
   { href: "#main-case", label: "营销自动化" },
   { href: "#agent", label: "Agent" },

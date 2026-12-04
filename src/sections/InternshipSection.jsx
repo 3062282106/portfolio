@@ -22,7 +22,7 @@ function DemoCard({ demo }) {
 
 export default function InternshipSection() {
   return (
-    <section className="internships" id="experience" aria-label="工作经历">
+    <section className="internships" id="experience" aria-label="实习经历">
       <div className="container">
         {INTERNSHIPS.map(({ company, team, logo, role, start, end, summary, demos = [] }) => {
           const [featured, ...rest] = demos;
